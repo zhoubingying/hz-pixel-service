@@ -1,0 +1,10 @@
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/deps/owned_ttf_parser-dd47d87acd815605.d: /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/lib.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/convert.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/owned.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/preparse.rs
+
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/deps/libowned_ttf_parser-dd47d87acd815605.rlib: /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/lib.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/convert.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/owned.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/preparse.rs
+
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/deps/libowned_ttf_parser-dd47d87acd815605.rmeta: /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/lib.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/convert.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/owned.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/preparse.rs
+
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/lib.rs:
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/convert.rs:
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/owned.rs:
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/owned_ttf_parser-0.15.2/src/preparse.rs:

@@ -1,0 +1,1 @@
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/hanzi-pixel-service: /home/zhoubingying/projects/rust/hanzi-pixel-service/src/main.rs /home/zhoubingying/projects/rust/hanzi-pixel-service/src/utils/mod.rs

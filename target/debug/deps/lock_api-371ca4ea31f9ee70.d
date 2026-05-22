@@ -1,0 +1,10 @@
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/deps/lock_api-371ca4ea31f9ee70.d: /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/lib.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/mutex.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/remutex.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/rwlock.rs
+
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/deps/liblock_api-371ca4ea31f9ee70.rlib: /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/lib.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/mutex.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/remutex.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/rwlock.rs
+
+/home/zhoubingying/projects/rust/hanzi-pixel-service/target/debug/deps/liblock_api-371ca4ea31f9ee70.rmeta: /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/lib.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/mutex.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/remutex.rs /home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/rwlock.rs
+
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/lib.rs:
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/mutex.rs:
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/remutex.rs:
+/home/zhoubingying/.cargo/registry/src/mirrors.ustc.edu.cn-38d0e5eb5da2abae/lock_api-0.4.14/src/rwlock.rs:
